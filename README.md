@@ -41,11 +41,11 @@ This repository includes St. Patrick's Day-tagged deals from firms with a verifi
 
 **Do these firms have discount codes?**
 
-Yes. Every one of the 8 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 70% off with code PFD at FundingTraders. The code is separate from the St. Patrick's Day offer itself: the offer belongs to the campaign, the code works whatever the season.
+Yes. Every one of the 8 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 75% off with code PFD at FundingTraders. The code is separate from the St. Patrick's Day offer itself: the offer belongs to the campaign, the code works whatever the season.
 
 **How much is off?**
 
-The newest deal is 25% off. Standing discount codes among these firms run 70% off, and every deal in the history below states its own figure.
+The newest deal is 25% off. Standing discount codes among these firms run 75% off, and every deal in the history below states its own figure.
 
 ---
 
